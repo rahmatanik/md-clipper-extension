@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown Clipper",
+  "version": "1.0.0",
+  "description": "Clip any article or selection to clean Markdown. Copy it or download a .md file. Runs locally, no tracking.",
+  "minimum_chrome_version": "102",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Clip this page to Markdown"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Markdown Clipper</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<h1>Markdown Clipper</h1>
+<p id="source" class="muted">Reading page...</p>
+<textarea id="preview" readonly spellcheck="false" aria-label="Markdown preview"></textarea>
+<div class="options">
+  <label><input type="checkbox" id="front" checked> Front matter</label>
+  <label><input type="checkbox" id="heading" checked> Title heading</label>
+</div>
+<div class="actions">
+  <button id="copy" disabled>Copy Markdown</button>
+  <button id="download" disabled>Download .md</button>
+</div>
+<p id="status" class="muted" role="status"></p>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

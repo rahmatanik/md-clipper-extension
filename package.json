@@ -1,0 +1,11 @@
+{
+  "name": "md-clipper-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "zip": "zip -r md-clipper.zip manifest.json popup.* lib"
+  },
+  "license": "MIT"
+}
